@@ -1,0 +1,12 @@
+.vs/
+bin/
+bin-int/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+*.pdb
+*.ilk
+*.exe
+imgui.ini
